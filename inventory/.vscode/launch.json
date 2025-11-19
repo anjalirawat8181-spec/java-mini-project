@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "InventoryApp",
+            "request": "launch",
+            "mainClass": "InventoryApp",
+            "projectName": "inventory_9a7cde58"
+        },
+        {
+            "type": "java",
+            "name": "Launch Inventory App",
+            "request": "launch",
+            "mainClass": "InventoryApp",
+            "projectName": "inventory",
+            "vmArgs": "--module-path \"C:\\javafx-sdk-21.0.9\\lib;lib\\mysql-connector-j-9.5.0.jar\" --add-modules javafx.controls,javafx.fxml,mysql.connector.j"
+        }
+    ]
+}

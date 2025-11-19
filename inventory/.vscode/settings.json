@@ -1,0 +1,10 @@
+{
+    "java.project.referencedLibraries": [
+        // This line finds all JAR files in your 'lib' folder
+        "lib/**/*.jar",
+        
+        // This line finds all the JavaFX JAR files.
+        // Use forward slashes even on Windows.
+        "C:/javafx-sdk-21.0.9/lib/**/*.jar"
+    ]
+}
